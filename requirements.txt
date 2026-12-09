@@ -1,0 +1,6 @@
+# Lingkungan APLIKASI (deteksi + dashboard). Diuji pada Python 3.10 - 3.13.
+# mediapipe menarik opencv-contrib-python sendiri: JANGAN memasang opencv-python bersamaan (keduanya menimpa folder cv2).
+mediapipe==0.10.33
+numpy
+streamlit>=1.37
+pytest

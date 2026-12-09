@@ -1,0 +1,32 @@
+# --- lingkungan & cache ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.DS_Store
+Thumbs.db
+
+# --- model (diunduh otomatis saat pertama kali dijalankan) ---
+models/*.task
+models/*.part
+models/*.keras
+models/*.tflite
+models/calibration.json
+
+# --- DATA PRIBADI: foto wajah, catatan kejadian, siaran langsung. JANGAN di-commit ---
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+data/live.*
+data/*.db
+data/*.db-wal
+data/*.db-shm
+snapshots/*
+!snapshots/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+logs/
